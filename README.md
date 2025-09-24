@@ -53,7 +53,5 @@ Open PowerShell as Administrator.
 Navigate to the script directory.
 
 Execute:
-
 .\esxi_ssh_manager.ps1
-Copy code
-.\esxi_ssh_enable.ps1
+
